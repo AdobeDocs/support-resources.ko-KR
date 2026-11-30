@@ -12,9 +12,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4b28824c942028c3152a2b59f15bcde436a91185
+source-git-commit: 949dcba822f158faf303514f862430dd42c0e3d2
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '486'
 ht-degree: 11%
 ---
 # [!DNL Adobe Business Platform] 및 Admin Console FAQ
@@ -105,8 +105,3 @@ AAC는 고객에게 Workfront의 향후 경험에서 최상의 업데이트와 �
 
 +++
 
-+++**현재 Workfront 고객이 사용할 수 없는 AAC의 새로운 기능은 무엇입니까?**
-
-
-
-+++
