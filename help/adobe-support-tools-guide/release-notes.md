@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,14 @@ ht-degree: 0%
 새 기능 ![개](../adobe-support-tools-guide/assets/new.svg)개
 ![수정](../adobe-support-tools-guide/assets/fix.svg) 수정 사항 및 개선 사항
 ![버그](../adobe-support-tools-guide/assets/bug.svg) 알려진 문제
+
+## 2026년 12월 9일 - Experience League 지원에서 Premium Learning 사례 제출
+
+1. Premium Learning 구독이 있는 경우 이제 Experience League 지원에서 Premium Learning에 대한 사례를 제출할 수 있습니다.
+
+1. Premium Learning 권한은 단일 조직에 연결되어 있지 않습니다. 로그인한 이메일 주소에 Premium Learning에 대한 액세스 권한이 있는 경우 선택한 모든 조직에서 Premium Learning 사례를 관리할 수 있습니다.
+
+1. 처음에는 클래식 케이스 양식을 통해서만 케이스를 제출할 수 있습니다. Premium Learning용 **AI 채팅**&#x200B;이(가) 향후 릴리스에 추가됩니다.
 
 ## 2026년 9월 15일 - 일본의 운영 시간 후 지원 업데이트
 
