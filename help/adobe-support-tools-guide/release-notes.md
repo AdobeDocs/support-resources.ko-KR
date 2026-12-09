@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,14 @@ ht-degree: 0%
 새 기능 ![개](../adobe-support-tools-guide/assets/new.svg)개
 ![수정](../adobe-support-tools-guide/assets/fix.svg) 수정 사항 및 개선 사항
 ![버그](../adobe-support-tools-guide/assets/bug.svg) 알려진 문제
+
+## 2026년 12월 9일 - Experience League 지원에서 Premium Learning 사례 제출
+
+1. Premium Learning 구독이 있는 경우 이제 Experience League 지원에서 Premium Learning에 대한 사례를 제출할 수 있습니다.
+
+1. Premium Learning 권한은 단일 조직에 연결되어 있지 않습니다. 로그인한 이메일 주소에 Premium Learning에 대한 액세스 권한이 있는 경우 선택한 모든 조직에서 Premium Learning 사례를 관리할 수 있습니다.
+
+1. 처음에는 클래식 케이스 양식을 통해서만 케이스를 제출할 수 있습니다. Premium Learning용 **AI 채팅**&#x200B;이(가) 향후 릴리스에 추가됩니다.
 
 ## 2026년 9월 15일 - 일본의 운영 시간 후 지원 업데이트
 
@@ -147,7 +155,7 @@ ht-degree: 0%
 
 1. 이제 **[!UICONTROL 우선 순위별 사례 수]** 차트에서 마우스로 가리키면 더 자세한 분류를 제공합니다. 우선 순위 세그먼트 위로 마우스를 가져가면 열려 있는 서비스 케이스 수와 닫힌 서비스 케이스 수와 함께 총 서비스 케이스 수를 표시하는 도구 설명이 표시됩니다.
 
-1. 이제 **[!UICONTROL 제품 상태]** 위젯에서 대화형 제품 필터링을 지원합니다. 시스템 상태 경고는 홈 페이지에서 직접 하나 이상의 제품을 선택하여 필터링할 수 있습니다. 이 위젯에서 제품을 선택하면 더 이상 [status.adobe.com](http://status.adobe.com/ko-kr)&#x200B;(으)로 리디렉션되지 않습니다.
+1. 이제 **[!UICONTROL 제품 상태]** 위젯에서 대화형 제품 필터링을 지원합니다. 시스템 상태 경고는 홈 페이지에서 직접 하나 이상의 제품을 선택하여 필터링할 수 있습니다. 이 위젯에서 제품을 선택하면 더 이상 [status.adobe.com](http://status.adobe.com)&#x200B;(으)로 리디렉션되지 않습니다.
 
 1. 이제 **[!UICONTROL 제품 상태]** 위젯에 보다 직관적인 순서로 제품이 나열됩니다. 활성 문제가 있는 제품이 먼저 나타나고 그 다음에 나머지 제품이 알파벳순으로 정렬됩니다.
 
