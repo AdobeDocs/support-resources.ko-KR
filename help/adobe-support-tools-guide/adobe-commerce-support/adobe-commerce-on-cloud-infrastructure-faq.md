@@ -56,7 +56,7 @@ Pro Staging 및 Production의 경우, 다음과 함께 Adobe Commerce 지원 티
 
 Adobe은 인프라 측 변경 사항을 처리합니다. 팀이 필요에 따라 `.magento/services.yaml` 및 `.magento.app.yaml`을(를) 업데이트한 다음 프로젝트 구성을 배포하여 변경 내용이 적용되도록 해야 합니다.
 
-[서비스 구성](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)을 참조하세요.
+[서비스 구성](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)을 참조하세요.
 
 #### Pro Staging 서비스 변경을 미리 예약할 수 있습니까?
 
@@ -70,7 +70,7 @@ Adobe 인프라에 최소 48시간 영업시간 통지를 합니다.
 - 변경 일정을 고려하기 전에 Adobe 지원부의 최종 확인을 기다리십시오.
 - Adobe은 변경하는 동안 유지 관리 모드를 권장합니다.
 
-[서비스 업데이트 모범 사례](https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services)를 참조하세요.
+[서비스 업데이트 모범 사례](https://experienceleague.adobe.com/ko/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services)를 참조하세요.
 
 ### &#x200B;2. 서비스 업그레이드 및 애플리케이션 책임
 
@@ -88,7 +88,7 @@ Adobe은 Pro Staging 및 프로덕션에서 MariaDB, Valkey/Redis, OpenSearch �
 - 일부 데이터베이스를 업그레이드하려면 먼저 운영 체제를 업그레이드해야 합니다.
 - Pro Staging에서 결합된 변경 사항을 테스트한 다음 Adobe 지원을 통해 프로덕션 계획 및 유지 관리 창을 확인합니다.
 
-[Commerce 버전 업그레이드](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)를 참조하십시오.
+[Commerce 버전 업그레이드](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)를 참조하십시오.
 
 #### Pro Integration에서 직접 서비스를 업그레이드할 수 있습니까?
 
@@ -108,13 +108,13 @@ Adobe은 Pro Staging 및 프로덕션에서 MariaDB, Valkey/Redis, OpenSearch �
 
 제품 및 카탈로그 데이터는 OpenSearch가 아닌 Commerce 데이터베이스에 저장되므로 안전합니다. 그러나 검색 인덱스는 안정적으로 이월되지 않으므로 업그레이드 후 전체 다시 인덱스로 다시 빌드해야 합니다. 색인 재지정이 완료될 때까지 검색 및 범주 결과에서 제품이 누락될 수 있으므로 사용량이 적은 시간 동안 업그레이드 및 색인 재지정을 예약하십시오. 리인덱싱 시간은 카탈로그 크기에 따라 다릅니다. 작은 카탈로그의 경우 분 단위부터 큰 카탈로그의 경우 몇 시간까지가 좋습니다.
 
-[OpenSearch 서비스 설정](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/opensearch)을 참조하십시오.
+[OpenSearch 서비스 설정](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/configure/service/opensearch)을 참조하십시오.
 
 #### Redis에서 Valkey로 이동할 때 세션과 캐시가 유지됩니까?
 
 아니요. 스위치를 새 캐시를 만드는 것으로 취급합니다. 기존 캐시 및 세션 데이터는 유지되지 않으며 마이그레이션 후 사용자가 로그아웃됩니다. 트래픽이 적은 창에 대한 변경 계획을 수립합니다.
 
-[Valkey 서비스 설정](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/valkey)을(를) 참조하십시오.
+[Valkey 서비스 설정](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/configure/service/valkey)을(를) 참조하십시오.
 
 ### &#x200B;3. 다운타임 및 업그레이드 준비
 
@@ -126,7 +126,7 @@ Adobe은 Pro Staging 및 프로덕션에서 MariaDB, Valkey/Redis, OpenSearch �
 
 팀 또는 구현 파트너의 엔지니어는 온라인 상태로 유지되어야 하며 예약된 프로덕션 업그레이드 창 전체에서 사용할 수 있어야 Adobe 지원과 조정하고, 필요에 따라 유지 관리 모드 및 배포를 활성화하고, 중요한 애플리케이션 및 비즈니스 워크플로우를 확인할 수 있습니다. 트래픽이 적은 기간 동안 예약하거나 유지 관리 모드를 활성화해도 이 요구 사항이 충족되지 않습니다.
 
-[업그레이드 중 고객 가용성](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades)을 확인하세요.
+[업그레이드 중 고객 가용성](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades)을 확인하세요.
 
 #### 상점 및 관리자를 계속 사용할 수 있습니까?
 
@@ -149,7 +149,7 @@ Adobe은 Pro Staging 및 프로덕션에서 MariaDB, Valkey/Redis, OpenSearch �
 
 Commerce 애플리케이션 버전이 변경되지 않았더라도 Adobe이 서비스 변경을 완료한 후 환경을 배포합니다. OpenSearch의 경우 전체 색인 재지정을 계획합니다. RabbitMQ의 경우 재배포하여 메시지 대기열을 다시 초기화합니다. 그런 다음 팀으로 하여금 상점, 관리자 및 주요 애플리케이션 워크플로우를 테스트한 후 업그레이드를 완료하도록 하십시오.
 
-[Commerce 버전 업그레이드](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)를 참조하십시오.
+[Commerce 버전 업그레이드](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)를 참조하십시오.
 
 ### &#x200B;4. 운영 체제 유지 관리
 
@@ -175,7 +175,7 @@ Cloud 계정 소유자는 사전 이메일 알림을 받습니다. 적용 가능
 
 보안상의 이유로 Adobe은 특정 패키지 세부 정보를 공유하지 않습니다. 모든 업데이트는 Adobe Commerce 시스템 요구 사항에 따라 유효성이 검사됩니다.
 
-[시스템 요구 사항](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements)을 참조하세요.
+[시스템 요구 사항](https://experienceleague.adobe.com/ko/docs/commerce-operations/installation-guide/system-requirements)을 참조하세요.
 
 ### &#x200B;5. 백업 및 복구
 
@@ -183,13 +183,13 @@ Cloud 계정 소유자는 사전 이메일 알림을 받습니다. 적용 가능
 
 다운그레이드 또는 롤백은 비표준이며 마지막 수단으로 간주됩니다. Adobe은 위험 및 복구 계획을 평가한 후 기술적으로 실현 가능하고 적절한지 검토하고 지원 티켓을 제출하여 옵션에 대해 논의합니다. 다운그레이드된 데이터베이스 서비스는 비어 있으므로 팀은 고객이 만든 데이터베이스 백업 또는 덤프에서 데이터를 복원해야 합니다. 업그레이드하기 전에 데이터베이스 및 코드 백업을 만들고 유효성을 검사한 다음 Adobe 지원 팀과 함께 유지 관리 모드를 활성화하십시오.
 
-[클라우드의 백업(스냅숏): FAQ](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade)를 참조하세요.
+[클라우드의 백업(스냅숏): FAQ](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade)를 참조하세요.
 
 #### 수동 백업은 어떻게 작성합니까?
 
-Starter 및 Pro 통합의 경우 Cloud Console에서 수동 백업을 생성하거나 Cloud CLI에서 스냅샷을 생성합니다. 환경에 대한 [관리자 역할](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access)이(가) 있어야 합니다. 수동 백업은 7일 이내에 복원할 수 있습니다.
+Starter 및 Pro 통합의 경우 Cloud Console에서 수동 백업을 생성하거나 Cloud CLI에서 스냅샷을 생성합니다. 환경에 대한 [관리자 역할](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/user-access)이(가) 있어야 합니다. 수동 백업은 7일 이내에 복원할 수 있습니다.
 
-Pro Staging 및 Production의 경우 별도의 수동 데이터베이스 백업이 필요할 때 데이터베이스 덤프를 만듭니다. 팀은 데이터베이스 덤프를 만들고 복원합니다. Adobe/Platform은 이러한 고객 관리 덤프/복원 작업을 수행하지 않습니다. [데이터베이스 백업](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)을 참조하십시오.
+Pro Staging 및 Production의 경우 별도의 수동 데이터베이스 백업이 필요할 때 데이터베이스 덤프를 만듭니다. 팀은 데이터베이스 덤프를 만들고 복원합니다. Adobe/Platform은 이러한 고객 관리 덤프/복원 작업을 수행하지 않습니다. [데이터베이스 백업](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)을 참조하십시오.
 
 Pro 스테이징 및 프로덕션 클러스터에서 직접 코드를 백업할 수도 있습니다. 아래 명령은 `pub/media`을(를) 제외하고 나열된 응용 프로그램 및 프로젝트 경로에서 `var/support` 아래에 압축된 보관 파일을 만듭니다. 데이터베이스를 백업하지 않습니다. 필요한 경우 별도의 데이터베이스 덤프를 만듭니다. 아카이브에 의존하기 전에 프로젝트에 대해 포함된 경로 및 제외 를 검토하십시오. 터미널에서 명령을 실행하여 포함하거나 제외할 폴더 또는 경로에 대해 해당 명령을 조정합니다.
 
@@ -198,7 +198,7 @@ mkdir -p var/support
 /usr/bin/nice -n 15 /bin/tar -czhf var/support/code-$(date +"%Y%m%d%H%M%p").tar.gz app bin composer.* dev lib pub/*.php pub/errors setup vendor --exclude='pub/media'
 ```
 
-[백업 관리](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/snapshots)를 참조하십시오.
+[백업 관리](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/storage/snapshots)를 참조하십시오.
 
 #### 자동 백업에서 복원을 요청하려면 어떻게 해야 합니까?
 
@@ -210,7 +210,7 @@ Pro Staging 또는 Production에서 재해 복구 백업을 사용할 수 있는
 
 적절한 수동 스냅샷 복원의 경우 Experience League은 60GB 데이터베이스의 경우 약 1시간, 200GB를 초과하는 데이터베이스의 경우 5시간 범위의 예제를 제공합니다. 이는 예상 복구 작업이며 보장되지는 않으며 Pro Staging 또는 Production에서 수동 스냅샷 복구를 사용할 수 없습니다.
 
-[데이터베이스 백업](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)을 참조하십시오.
+[데이터베이스 백업](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)을 참조하십시오.
 
 ### &#x200B;6. 용량, 스토리지 및 자동 크기 조정
 
@@ -218,7 +218,7 @@ Pro Staging 또는 Production에서 재해 복구 백업을 사용할 수 있는
 
 표준 크기의 Pro 통합 환경을 사용하는 경우 Adobe Commerce 지원을 통해 향상된 통합으로 업그레이드를 요청할 수 있습니다.
 
-향상된 통합으로 더 많은 리소스를 얻을 수 있지만 모든 성능 문제가 해결되지는 않을 수 있습니다. 이점은 애플리케이션의 리소스 요구 사항에 따라 다릅니다. 통합 환경 성능 사례에 대해서는 [통합 환경 지침](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment)을 참조하십시오.
+향상된 통합으로 더 많은 리소스를 얻을 수 있지만 모든 성능 문제가 해결되지는 않을 수 있습니다. 이점은 애플리케이션의 리소스 요구 사항에 따라 다릅니다. 통합 환경 성능 사례에 대해서는 [통합 환경 지침](https://experienceleague.adobe.com/ko/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment)을 참조하십시오.
 
 [통합 환경 개선 요청](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-27242)을 참조하세요.
 
@@ -253,7 +253,7 @@ Adobe은 증가와 원래 크기로의 복귀를 모두 예약하고 확인을 �
 
 자동 크기 조정이 활성화되면 서비스 노드 IP에서 아웃바운드 트래픽이 발생합니다. 그에 따라 서드파티 허용 목록을 업데이트합니다. 트래픽이 많은 계획된 이벤트 전에 용량을 계속 요청하십시오.
 
-[크기 조정된 아키텍처](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture) 및 [자동 크기 조정](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/autoscaling)을 참조하세요.
+[크기 조정된 아키텍처](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture) 및 [자동 크기 조정](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/architecture/autoscaling)을 참조하세요.
 
 #### 수평 자동 크기 조정 기능의 소요 시간 및 크기 조정 트리거는 무엇입니까?
 
@@ -282,7 +282,7 @@ Adobe은 증가와 원래 크기로의 복귀를 모두 예약하고 확인을 �
 
 연속적인 디스크 증가는 AWS 쿨다운 기간이 적용될 수 있습니다. 추가적인 증가를 요청하기 전에 Adobe 지원 팀에 타이밍을 확인하십시오.
 
-[디스크 공간 관리](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space)를 참조하십시오.
+[디스크 공간 관리](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space)를 참조하십시오.
 
 ### &#x200B;7. 도메인 및 인증서
 
@@ -297,7 +297,7 @@ Adobe이 도메인을 추가한 후 각 호스트 이름에 필요한 레코드 
 
 Apex 도메인과 하위 도메인을 모두 구성하는 경우 각각에 대한 적절한 레코드를 구성합니다. DNS 영역에 제한적인 CAA 정책이 있는 경우 Let&#39;s Encrypt가 인증서를 발급하도록 허용해야 합니다.
 
-[시작 검사 목록](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/checklist)을 참조하세요.
+[시작 검사 목록](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/launch/checklist)을 참조하세요.
 
 #### SSL 인증서 프로비저닝은 얼마나 걸립니까?
 
@@ -307,7 +307,7 @@ Adobe은 Pro 스테이징, Pro 프로덕션 및 Starter 프로덕션 환경에 �
 
 인증서 유효성 검사가 실패하면 DNS 레코드가 Adobe에서 제공한 값과 일치하는지 확인하십시오. DNS 영역에 제한적인 CAA 정책이 있는 경우 Let&#39;s Encrypt가 허용되는지 확인합니다.
 
-[SSL(TLS) 인증서 FAQ](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq)를 참조하십시오.
+[SSL(TLS) 인증서 FAQ](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq)를 참조하십시오.
 
 #### 나만의 SSL 인증서를 사용할 수 있습니까?
 
@@ -321,7 +321,7 @@ SFTP를 통해 `var/ssl`과(와) 같이 웹에 액세스할 수 없는 서버 �
 - **갱신:** 만료 전 30일 이상 전에 갱신합니다. 그렇지 않으면 Adobe의 자동화는 사용자 정의 인증서를 Let&#39;s Encrypt 인증서로 대체합니다.
 - **와일드카드 인증서:**&#x200B;은(는) 사용자 정의 인증서로만 지원됩니다.
 
-[사용자 지정 SSL 인증서 만료 정보](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information)를 참조하세요.
+[사용자 지정 SSL 인증서 만료 정보](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information)를 참조하세요.
 
 ### &#x200B;8. 액세스 및 연결
 
@@ -331,7 +331,7 @@ SFTP를 통해 `var/ssl`과(와) 같이 웹에 액세스할 수 없는 서버 �
 
 #### 세 번째 파티 의 아웃바운드 IP 주소는 어디에서 찾을 수 있습니까?
 
-환경에 따라 다릅니다. 통합의 경우 [지역 IP 주소](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses)에서 게시된 지역 IP 주소를 사용하십시오. Pro 스테이징 및 프로덕션의 경우, 아웃바운드 트래픽은 프로젝트 아키텍처에 따라 코어 또는 서비스 노드를 통한 노드 주소 또는 NAT 기반 이그레스를 사용할 수 있습니다. 타사 허용 목록을 업데이트하기 전에 Adobe 지원에 환경에 적용할 수 있는 아웃바운드 IP 주소를 확인하십시오. 자동 크기 조정이 활성화된 경우 서비스 노드 IP도 필요한지 확인합니다. 도움이 필요한 경우 지원 사례를 엽니다.
+환경에 따라 다릅니다. 통합의 경우 [지역 IP 주소](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses)에서 게시된 지역 IP 주소를 사용하십시오. Pro 스테이징 및 프로덕션의 경우, 아웃바운드 트래픽은 프로젝트 아키텍처에 따라 코어 또는 서비스 노드를 통한 노드 주소 또는 NAT 기반 이그레스를 사용할 수 있습니다. 타사 허용 목록을 업데이트하기 전에 Adobe 지원에 환경에 적용할 수 있는 아웃바운드 IP 주소를 확인하십시오. 자동 크기 조정이 활성화된 경우 서비스 노드 IP도 필요한지 확인합니다. 도움이 필요한 경우 지원 사례를 엽니다.
 
 #### 관리자에서 403 오류가 발생하는 이유는 무엇입니까?
 
@@ -339,7 +339,7 @@ SFTP를 통해 `var/ssl`과(와) 같이 웹에 액세스할 수 없는 서버 �
 
 #### AWS PrivateLink를 설정하려면 어떻게 합니까?
 
-프로젝트 ID, AWS 계정 ID, 끝점 서비스 이름 및 필요한 포트(예: MySQL용 3306)로 지원 티켓을 제출합니다. Adobe과 팀이 각각 연결의 한 측면을 완료한 다음 보류 중인 연결을 수락합니다. 일반적으로 설치하는 데 며칠이 소요됩니다. 필수 구성 요소 및 설정 세부 정보는 [PrivateLink 서비스](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/privatelink-service)를 참조하십시오.
+프로젝트 ID, AWS 계정 ID, 끝점 서비스 이름 및 필요한 포트(예: MySQL용 3306)로 지원 티켓을 제출합니다. Adobe과 팀이 각각 연결의 한 측면을 완료한 다음 보류 중인 연결을 수락합니다. 일반적으로 설치하는 데 며칠이 소요됩니다. 필수 구성 요소 및 설정 세부 정보는 [PrivateLink 서비스](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/privatelink-service)를 참조하십시오.
 
 #### New Relic 액세스 권한을 얻으려면 어떻게 해야 합니까?
 
@@ -351,7 +351,7 @@ New Relic의 **관리** > **사용자 관리**&#x200B;에서 계정 소유자에
 - **Nerdlet을 찾을 수 없음:** 앱을 사용하도록 설정하지 않았거나 사용자에게 기본 액세스만 있을 수 있습니다.
 - **프로젝트가 구성되지 않았거나 계정 소유자가 액세스할 수 없습니다.** Adobe 고객 기술 관리자(CTA)에 문의하거나 지원 티켓을 제출하여 구성 지원을 받으십시오.
 
-[Adobe Commerce Cloud 프로젝트에서 New Relic에 액세스할 수 없음](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account)을 참조하십시오.
+[Adobe Commerce Cloud 프로젝트에서 New Relic에 액세스할 수 없음](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account)을 참조하십시오.
 
 #### sudo 또는 root 액세스 또는 서버 암호를 얻을 수 있습니까?
 
@@ -361,13 +361,13 @@ New Relic의 **관리** > **사용자 관리**&#x200B;에서 계정 소유자에
 
 아니요. SSH 액세스에는 환경에서 역할을 가진 프로젝트 사용자가 필요합니다. 공급업체가 파일만 전송해야 하는 경우 sFTP를 사용합니다.
 
-[보안 연결](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/secure-connections)을 참조하세요.
+[보안 연결](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/develop/secure-connections)을 참조하세요.
 
 #### SSH로 연결할 수 없는 이유는 무엇입니까?
 
 사용자가 해당 환경에서 역할을 사용하여 프로젝트에 추가되고 다단계 인증이 설정되어 있는지 확인하십시오. SSH 키 또는 사용자를 추가한 경우 환경을 다시 배포합니다.
 
-사용자 또는 SSH 키를 추가한 후 [SSH 액세스 거부됨](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-34043)을(를) 참조하십시오.
+사용자 또는 SSH 키를 추가한 후 [SSH 액세스 거부됨](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-34043)을(를) 참조하십시오.
 
 ### &#x200B;9. 이메일(SendGrid)
 
@@ -377,7 +377,7 @@ New Relic의 **관리** > **사용자 관리**&#x200B;에서 계정 소유자에
 
 #### 이메일이 도착하지 않습니다. 무엇을 확인해야 합니까?
 
-통합 및 스타터 스테이징의 경우 Cloud Console의 **발신 이메일 활성화** 설정을 사용합니다. 프로젝트를 열고 **환경**&#x200B;으로 이동하고 환경을 선택한 다음 **환경 구성**&#x200B;을 열고 토글을 확인합니다. 이 설정은 발신 전자 메일이 기본적으로 활성화되는 Pro Staging 또는 프로덕션을 제어하지 않습니다. 클라우드 콘솔은 실제 상태를 반영하지 않을 수 있습니다. Pro 상태를 확인해야 하는 경우 Adobe Commerce 지원에 문의하십시오. [발신 전자 메일 구성](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails)을 참조하세요. 보낸 사람 주소가 사용자가 소유한 도메인을 사용하며 보낸 사람 도메인의 DNS 레코드가 올바르게 구성되어 있는지 확인합니다. Pro Staging 및 프로덕션의 경우, 지원에서 제공한 모든 SendGrid 인증 레코드가 DNS에 게시되었는지 확인합니다.
+통합 및 스타터 스테이징의 경우 Cloud Console의 **발신 이메일 활성화** 설정을 사용합니다. 프로젝트를 열고 **환경**&#x200B;으로 이동하고 환경을 선택한 다음 **환경 구성**&#x200B;을 열고 토글을 확인합니다. 이 설정은 발신 전자 메일이 기본적으로 활성화되는 Pro Staging 또는 프로덕션을 제어하지 않습니다. 클라우드 콘솔은 실제 상태를 반영하지 않을 수 있습니다. Pro 상태를 확인해야 하는 경우 Adobe Commerce 지원에 문의하십시오. [발신 전자 메일 구성](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/outgoing-emails)을 참조하세요. 보낸 사람 주소가 사용자가 소유한 도메인을 사용하며 보낸 사람 도메인의 DNS 레코드가 올바르게 구성되어 있는지 확인합니다. Pro Staging 및 프로덕션의 경우, 지원에서 제공한 모든 SendGrid 인증 레코드가 DNS에 게시되었는지 확인합니다.
 
 환경에서 제어할 수 있는 테스트 메시지 하나를 확인할 수 있는 주소로 보낸 다음 받은 편지함 및 스팸 폴더를 검토합니다.
 
@@ -389,7 +389,7 @@ Pro 환경에서 최대 SendGrid 크레딧이 초과되었음을 명시적으로
 
 문제가 계속되면 환경, 영향을 받는 수신자 주소, 메시지 제목 및 대략적인 전송 시간과 함께 지원 티켓을 제출하십시오. 지원에서 최근 30일 동안의 SendGrid 활동 로그를 검토할 수 있습니다.
 
-[SendGrid 전자 메일 서비스](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid) 및 [발신 전자 메일 구성](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails)을 참조하십시오.
+[SendGrid 전자 메일 서비스](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/sendgrid) 및 [발신 전자 메일 구성](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/outgoing-emails)을 참조하십시오.
 
 #### 지난 30일 동안의 이메일 로그를 받을 수 있습니까?
 
@@ -407,7 +407,7 @@ Pro 환경에서 최대 SendGrid 크레딧이 초과되었음을 명시적으로
 
 **메시지 크기:** 메시지는 총 30MB로 제한됩니다. 첨부 파일을 10MB 미만으로 유지합니다.
 
-[SendGrid 크레딧이 초과되면 전송되지 않은 전자 메일](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25701), [SendGrid 파일 제한](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation), [스팸으로 가는 전자 메일](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-27596)을 참조하십시오.
+[SendGrid 크레딧이 초과되면 전송되지 않은 전자 메일](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-25701), [SendGrid 파일 제한](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation), [스팸으로 가는 전자 메일](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-27596)을 참조하십시오.
 
 ### &#x200B;10. 자격 증명 및 배포
 
@@ -439,7 +439,7 @@ vendor/bin/ece-tools cron:disable
 vendor/bin/ece-tools cron:enable
 ```
 
-[Crons 속성](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property)을 참조하세요.
+[Crons 속성](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property)을 참조하세요.
 
 ### &#x200B;11. 지원 받기
 
@@ -453,4 +453,4 @@ vendor/bin/ece-tools cron:enable
 
 #### 계획된 유지 관리에 대한 알림을 받으려면 어떻게 해야 합니까?
 
-[status.adobe.com](https://status.adobe.com/help/proactivesubscriptions)에서 사전 알림을 구독하고 Adobe Commerce을 선택하십시오.
+[status.adobe.com](https://status.adobe.com/ko-kr/help/proactivesubscriptions)에서 사전 알림을 구독하고 Adobe Commerce을 선택하십시오.
