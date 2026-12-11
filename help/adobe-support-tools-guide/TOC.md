@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 5c224ff05365a96b1259adcde2bea70061fe27e5
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '403'
 ht-degree: 2%
 ---
 # Adobe 지원 및 도구 안내서 {#adobe-support-tools-guide}
@@ -53,6 +53,7 @@ ht-degree: 2%
   - [FAQ](faq.md)
 - Adobe Commerce 지원 {#adobe-commerce-support}
   - [Adobe Commerce 지원 개요](adobe-commerce-support/adobe-commerce-support-overview.md)
+  - [클라우드 인프라의 Adobe Commerce FAQ](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Adobe Commerce 휴일 준비 {#adobe-commerce-holiday-readiness}
     - [개요](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [성능 최적화](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)

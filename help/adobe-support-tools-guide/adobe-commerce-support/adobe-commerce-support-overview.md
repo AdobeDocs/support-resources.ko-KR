@@ -19,14 +19,17 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '78'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 # Adobe Commerce 지원 개요
 
 Adobe Commerce 지원 문서는 Adobe Commerce 지원 사례를 열고 관리하고, 정책 및 에스컬레이션 경로를 이해하고, 클라우드 인프라에서 Adobe Commerce을 운영하고, 패치를 적용하고, 지원 관련 도구를 사용하는 데 도움이 됩니다.
 
+클라우드 서비스 업그레이드, 유지 관리, 백업, 확장 및 지원에 대한 답변은 [클라우드 인프라의 Adobe Commerce FAQ](adobe-commerce-on-cloud-infrastructure-faq.md)를 참조하십시오.
+
 Commerce 외부 제품을 포함한 전체 지원 가이드는 [Adobe 지원 및 도구 안내서 개요](../adobe-support-tools-guide-overview.md)를 참조하십시오.
+
 
