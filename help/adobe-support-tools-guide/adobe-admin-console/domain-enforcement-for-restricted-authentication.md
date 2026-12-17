@@ -56,8 +56,8 @@ ht-degree: 0%
 
 조직의 인증 및 보안 요구 사항과 일치하도록 도메인 및 디렉터리를 구성합니다.
 
-**도메인을 디렉터리에 연결:** 도메인의 사용자가 계정을 만들거나 개인 용도로 조직 전자 메일을 사용하지 못하도록 하려면 [도메인 적용이 활성화된 디렉터리에 연결](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)합니다.
+**도메인을 디렉터리에 연결:** 도메인의 사용자가 계정을 만들거나 개인 용도로 조직 전자 메일을 사용하지 못하도록 하려면 [도메인 적용이 활성화된 디렉터리에 연결](https://helpx.adobe.com/kr/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)합니다.
 
-**다른 디렉터리로 도메인 전송:** 하나 이상의 도메인에서 조직 전자 메일을 개인적으로 사용할 수 있도록 하려면 [도메인을 하나의 대상 디렉터리로 전송](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/move-domains-across-directories.html)한 다음 해당 디렉터리에 대한 도메인 적용을 끕니다.
+**다른 디렉터리로 도메인 전송:** 하나 이상의 도메인에서 조직 전자 메일을 개인적으로 사용할 수 있도록 하려면 [도메인을 하나의 대상 디렉터리로 전송](https://helpx.adobe.com/kr/business/enterprise/directories-domains-access/directories-and-domains/move-domains-across-directories.html)한 다음 해당 디렉터리에 대한 도메인 적용을 끕니다.
 
-**자동 계정 만들기 허용:** 사용자가 전자 메일 주소로만 Federated ID을 만들 수 있도록 하려면 도메인 적용과 [자동 계정 만들기](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/enable-automatic-account-creation.html)를 모두 사용하도록 설정하십시오.
+**자동 계정 만들기 허용:** 사용자가 전자 메일 주소로만 Federated ID을 만들 수 있도록 하려면 도메인 적용과 [자동 계정 만들기](https://helpx.adobe.com/kr/business/enterprise/directories-domains-access/directories-and-domains/enable-automatic-account-creation.html)를 모두 사용하도록 설정하십시오.
