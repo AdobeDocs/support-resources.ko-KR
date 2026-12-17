@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
+source-git-commit: 43b0664b845b020bcd390bc77606df98bd7f6f37
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # Adobe 지원 및 도구 안내서 {#adobe-support-tools-guide}
@@ -49,6 +49,8 @@ ht-degree: 2%
   - [감사 로그 다운로드 및 보고서 내보내기](adobe-admin-console/download-audit-logs-and-export-reports.md)
   - [기존 사용자를 Adobe Admin Console으로 마이그레이션](adobe-admin-console/migrate-existing-users-to-the-adobe-admin-console.md)
   - [Admin Console으로 Frame.io 사용자 관리 마이그레이션](adobe-admin-console/migrate-user-management-to-the-adobe-admin-console.md)
+  - [페더레이션 게스트 액세스](/help/adobe-support-tools-guide/adobe-admin-console/federated-guest-access.md)
+  - [제한된 인증에 대한 도메인 적용](/help/adobe-support-tools-guide/adobe-admin-console/domain-enforcement-for-restricted-authentication.md)
 - Adobe Workfront 지원 {#workfront}
   - [FAQ](faq.md)
 - Adobe Commerce 지원 {#adobe-commerce-support}
