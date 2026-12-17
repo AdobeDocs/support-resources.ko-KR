@@ -56,7 +56,7 @@ Federated Guest 액세스를 통해 관리자는 이메일 주소를 사용하�
 - GenStudio
 - Workfront
 
-페더레이션 게스트 [에 다른 제품을 할당하면 라이선스를 사용하지 않고](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)할 수 없습니다. 외부 파트너에게 다른 제품을 제공하려면 적절한 라이선스 권한을 제공하는 [대체 온보딩 방법](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html)을 사용하십시오.
+페더레이션 게스트 [에 다른 제품을 할당하면 라이선스를 사용하지 않고](https://helpx.adobe.com/kr/business/enterprise/products-entitlements/manage-products/assign-products.html)할 수 없습니다. 외부 파트너에게 다른 제품을 제공하려면 적절한 라이선스 권한을 제공하는 [대체 온보딩 방법](https://helpx.adobe.com/kr/business/enterprise/users/users-and-groups/manage-users-individually.html)을 사용하십시오.
 
 ## Federated Guest Access의 이점
 
@@ -121,9 +121,9 @@ IdP는 신뢰할 수 있는 소스로 유지됩니다. 페더레이션 게스트
 
 Federated guest 온보딩 일반 Federated Users 온보딩 미러:
 
-- Admin Console에서 **도메인 설정:** 관리자 [게스트 도메인 구성](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html).
+- Admin Console에서 **도메인 설정:** 관리자 [게스트 도메인 구성](https://helpx.adobe.com/kr/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html).
 - **사용자 추가:** 페더레이션 게스트는 일반 페더레이션 사용자와 같은 방식으로 추가됩니다.
-- **제품 할당:** 제품은 같은 방식으로 [할당](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)되지만 [지원되는 제품](#supported-products)만 할당할 수 있습니다. Photoshop과 같이 지원되지 않는 제품은 라이센스를 사용하지 않고 실패합니다.
+- **제품 할당:** 제품은 같은 방식으로 [할당](https://helpx.adobe.com/kr/business/enterprise/products-entitlements/manage-products/assign-products.html)되지만 [지원되는 제품](#supported-products)만 할당할 수 있습니다. Photoshop과 같이 지원되지 않는 제품은 라이센스를 사용하지 않고 실패합니다.
 - **공동 작업 초대 보내기:** 초대 전자 메일에는 자산 또는 인스턴스를 소유한 조직의 이름이 포함되어 있으므로 사용자가 프로필 또는 계정을 전환할 때 혼동을 줄일 수 있습니다.
 
 Federated Guest의 로그인 환경을 보다 쉽게 만들려면 디렉터리별 로그인 링크를 제공하는 것이 좋습니다. Admin Console에서 로그인 링크를 찾을 수 있습니다.
@@ -138,7 +138,7 @@ Federated Guest의 로그인 환경을 보다 쉽게 만들려면 디렉터리�
 
 처음 로그인할 때 페더레이션 게스트는 이메일 주소를 확인하고 초대 조직에 가입하는 데 동의합니다. 이후 IdP 시작 로그인을 포함하여 직원과 같이 초대하는 회사의 IdP를 통해 로그인합니다.
 
-표준 Adobe 로그인 페이지에 이메일 주소를 입력하면 페더레이션 게스트 계정이 열리지 않습니다. 대신 [IdP로 시작한 로그인](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) 또는 관리자의 로그인 링크를 사용하십시오.
+표준 Adobe 로그인 페이지에 이메일 주소를 입력하면 페더레이션 게스트 계정이 열리지 않습니다. 대신 [IdP로 시작한 로그인](https://helpx.adobe.com/kr/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) 또는 관리자의 로그인 링크를 사용하십시오.
 
 하나의 이메일 주소가 여러 Adobe 계정에 연결되어 있으면 계정 전환기는 로그인 후 모든 이메일 주소를 나열합니다. 프로필 전환과 달리 계정을 전환하려면 각 계정이 자체 페더레이션 또는 인증 방법을 가지고 있으므로 재인증이 필요합니다.
 
@@ -167,9 +167,9 @@ Federated Guest의 로그인 환경을 보다 쉽게 만들려면 디렉터리�
 
 이미 조직에 외부 파트너를 온보딩한 경우 새로운 페더레이션 게스트 계정을 만들지 말고 해당 계정을 업데이트하십시오. 이를 통해 자산 또는 데이터 손실을 방지할 수 있습니다.
 
-원래 이메일 주소를 사용하여 외부 파트너를 추가한 경우 인증 계정을 업데이트해야 합니다. [사용자 ID 유형 변경](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html)을 참조하십시오.
+원래 이메일 주소를 사용하여 외부 파트너를 추가한 경우 인증 계정을 업데이트해야 합니다. [사용자 ID 유형 변경](https://helpx.adobe.com/kr/business/enterprise/manage-users/switch-user-identity.html)을 참조하십시오.
 
-청구한 도메인이 있는 다른 이메일 주소 아래에 외부 파트너를 Federated ID으로 추가한 경우 이메일 주소를 업데이트해야 합니다. 자세한 내용은 [사용자 세부 정보 편집](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)을 참조하세요.
+청구한 도메인이 있는 다른 이메일 주소 아래에 외부 파트너를 Federated ID으로 추가한 경우 이메일 주소를 업데이트해야 합니다. 자세한 내용은 [사용자 세부 정보 편집](https://helpx.adobe.com/kr/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)을 참조하세요.
 
 **페더레이션 게스트에 대한 제품 할당이 실패한 이유는 무엇입니까?**
 
