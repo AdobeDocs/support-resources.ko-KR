@@ -36,7 +36,7 @@ ht-degree: 1%
 
 Federated Guest Access를 통해 기업 관리자는 Adobe Admin Console에서 내부 직원에게 적용되는 동일한 SSO 및 보안 표준을 사용하여 외부 에이전시, 공급업체 및 컨설팅 인력을 온보딩할 수 있습니다.
 
->[!I중요]
+>[ !I중요]
 >
 >페더레이션 게스트 액세스는 Adobe에서 직접 Enterprise Plan을 구입하고 하나 이상의 Active Federated Directory가 있는 조직만 사용할 수 있습니다. 조직이 이러한 기준을 충족하지만 Admin Console에 기능이 없는 경우 [Adobe 지원](https://adminconsole.adobe.com/support)에 문의하십시오.
 
