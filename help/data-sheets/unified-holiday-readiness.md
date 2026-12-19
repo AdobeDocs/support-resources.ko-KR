@@ -243,7 +243,7 @@ Adobe은 휴가철을 위해 Customer Journey Analytics 인스턴스를 준비�
 
 ### 크기 조정 준비
 
-가장 바쁜 시기에 우수한 고객 경험을 계획, 피벗 및 제공하는 데 도움이 되는 Adobe Commerce(및 선택 사항인 Adobe Experience Cloud 도구)를 사용하여 실행 가능한 전략을 제공하는 [계획 및 피벗: 2026년 성수기에 대한 전략적 접근](https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"} 안내서의 권장 사항을 따르십시오.
+가장 바쁜 시기에 우수한 고객 경험을 계획, 피벗 및 제공하는 데 도움이 되는 Adobe Commerce(및 선택 사항인 Adobe Experience Cloud 도구)를 사용하여 실행 가능한 전략을 제공하는 [계획 및 피벗: 2026년 성수기에 대한 전략적 접근](https://experienceleague.adobe.com/ko/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"} 안내서의 권장 사항을 따르십시오.
 
 ### 모범 사례
 
